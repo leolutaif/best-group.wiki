@@ -1,6 +1,8 @@
 Colaboradores:
 
 Meu nome é Leonardo Lutaif, faço Sistemas de Informação no Mackenzie e trabalho como gestor de mídia na Agencia Onda Y.
+Html, css, Javascript e Python.
+https://www.linkedin.com/in/leonardolutaif/
 
 
 Olá, me chamo João Lucas de Calorio, curso Sistemas de informação na Universidade Presbiteriana Mackenzie, atualmente não estou estagiando mas pretendo fazer algo relacionado a programação ou segurança de dados.
