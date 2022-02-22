@@ -1,1 +1,0 @@
-Meu nome é Leonardo Lutaif, faço Sistemas de Informação no Mackenzie e trabalho como gestor de mídia na Agencia Onda Y.
