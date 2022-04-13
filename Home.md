@@ -15,7 +15,8 @@
 ![Caso de Uso Carolina Piche pag1](https://user-images.githubusercontent.com/100203253/160943641-5d4ccdd9-9a39-40a2-8c74-3d1fbe411734.jpg)
 ![Caso de Uso Carolina Piche pag2](https://user-images.githubusercontent.com/100203253/160943741-bf986444-9672-468f-95ff-3d6d5f61d13f.jpg)
 ![Caso de Uso Carolina Piche pag3](https://user-images.githubusercontent.com/100203253/160943766-b25b0329-b5e4-4d49-90a0-30b7c9c34ce9.jpg)
-![Prototipos Carolina Piche](https://user-images.githubusercontent.com/100203253/160943781-878d23fa-2fec-4838-831c-fe90652f8b11.png)
+![Prototipos Carolina Piche](https://user-images.githubusercontent.com/100203253/163263508-03512e6b-8669-4935-b163-79e799dc6549.png)
+
 
 ## Especificação do Caso de Uso e Protótipo feito por João Lucas de Calorio
 ![Especificação do Caso de USO PARTE 1 Projeto_page-0001](https://user-images.githubusercontent.com/100203031/160944289-30f96290-cebb-4b6f-b2b9-08d2cb2f696c.jpg)
