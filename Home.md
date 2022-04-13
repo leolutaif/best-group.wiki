@@ -21,7 +21,8 @@
 ![Especificação do Caso de USO PARTE 1 Projeto_page-0001](https://user-images.githubusercontent.com/100203031/160944289-30f96290-cebb-4b6f-b2b9-08d2cb2f696c.jpg)
 ![Especificação do Caso de USO PARTE 1 Projeto_page-0002](https://user-images.githubusercontent.com/100203031/160944298-4c352aa2-368d-40a9-b432-16e9cd2988ca.jpg)
 ![Especificação do Caso de USO PARTE 1 Projeto_page-0003](https://user-images.githubusercontent.com/100203031/160944331-09ddd7b0-e9d6-4a93-a68d-6cb06c2c9fdf.jpg)
-![Protótipo PARTE 1 Projeto_page-0001](https://user-images.githubusercontent.com/100203031/160944347-06a7bd8f-62d5-4b56-bbf4-f21b2a4a6a3e.jpg)
+![PROTOTIPO PARTE 1 PROJETO CLIENTE COMPRADOR](https://user-images.githubusercontent.com/100203031/163080683-fe9bea94-1301-4cad-9eaf-5dd89dfd70d6.png)
+![PROTOTIPO PARTE 1 PROJETO CLIENTE VENDEDOR](https://user-images.githubusercontent.com/100203031/163080691-51054960-ec0f-4bc8-ae07-1a88b68cb877.png)
 
 
 
