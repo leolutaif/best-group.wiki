@@ -4,8 +4,7 @@
 
 # Diagrama de Domínio
 
-![Diagrama Casos de Uso](https://user-images.githubusercontent.com/100203253/165170368-e9d55842-e024-46fd-92e5-56d32183b2d3.jpg)
-ntent.com/100203253/163263508-03512e6b-8669-4935-b163-79e799dc6549.png)
+![Diagrama de Classe PROJETO ](https://user-images.githubusercontent.com/100203253/165170610-a4c5df6b-1d56-44f7-a54f-5dc994cf8004.png)
 
 # Diagrama de Casos de Uso
 ![Diagrama Casos de Uso](https://user-images.githubusercontent.com/100203253/165167489-89dd01f8-6680-488c-a47d-73aa2acb302d.jpg)
@@ -17,7 +16,8 @@ b6f-b2b9-08d2cb2f696c.jpg)
 ![Caso de Uso Carolina Piche_page-0002](https://user-images.githubusercontent.com/100203253/163266249-06e2d176-2059-44bf-9163-eb71aa042118.jpg)
 ![Caso de Uso Carolina Piche_page-0003](https://user-images.githubusercontent.com/100203253/163266253-72e2ef1d-ac20-440b-b992-dd377f7f7160.jpg)
 ![Caso de Uso Carolina Piche_page-0004](https://user-images.githubusercontent.com/100203253/163266255-aec4bb09-392d-4821-802c-ce66bc522fd8.jpg)
-![Prototipos Carolina Piche](https://user-images.githubuserco
+![Prototipos Carolina Piche](https://user-images.githubusercontent.com/100203253/165170661-98cc7e2b-111d-42b6-be9f-dffabefc1f8e.png)
+
 
 ## Especificação do Caso de Uso e Protótipo feito por João Lucas de Calorio
 ![Especificação do Caso de USO PARTE 1 Projeto_page-0001](https://user-images.githubusercontent.com/100203031/160944289-30f96290-cebb-4
