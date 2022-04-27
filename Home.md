@@ -31,6 +31,8 @@ b6f-b2b9-08d2cb2f696c.jpg)
 ![PROTOTIPO PARTE 1 PROJETO CLIENTE COMPRADOR](https://user-images.githubusercontent.com/100203031/163080683-fe9bea94-1301-4cad-9eaf-5dd89dfd70d6.png)
 ![PROTOTIPO PARTE 1 PROJETO CLIENTE VENDEDOR](https://user-images.githubusercontent.com/100203031/163080691-51054960-ec0f-4bc8-ae07-1a88b68cb877.png)
 
+## Diagrama de sequência João Lucas de Calorio
 
+![sequence diagram drawio](https://user-images.githubusercontent.com/100203031/165620630-43e9b63b-9141-4f21-9a02-74f1451eb795.png)
 
 
