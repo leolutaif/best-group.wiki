@@ -18,6 +18,10 @@ b6f-b2b9-08d2cb2f696c.jpg)
 ![Caso de Uso Carolina Piche_page-0004](https://user-images.githubusercontent.com/100203253/163266255-aec4bb09-392d-4821-802c-ce66bc522fd8.jpg)
 ![Prototipos Carolina Piche](https://user-images.githubusercontent.com/100203253/165170661-98cc7e2b-111d-42b6-be9f-dffabefc1f8e.png)
 
+## Diagrama de Sequência Carolina Muniz Piche
+
+![Diagrama de Sequencia Carolina Piche](https://user-images.githubusercontent.com/100203253/165604246-759de34e-77d5-4a35-a476-0e1d774e935e.png)
+
 
 ## Especificação do Caso de Uso e Protótipo feito por João Lucas de Calorio
 ![Especificação do Caso de USO PARTE 1 Projeto_page-0001](https://user-images.githubusercontent.com/100203031/165592068-892c3cf3-8d9c-423d-8b5b-776e2b3c996e.jpg)
