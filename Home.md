@@ -20,7 +20,8 @@ b6f-b2b9-08d2cb2f696c.jpg)
 
 ## Diagrama de Sequência Carolina Muniz Piche
 
-![Diagrama de Sequencia Carolina Piche](https://user-images.githubusercontent.com/100203253/165604246-759de34e-77d5-4a35-a476-0e1d774e935e.png)
+![Diagrama de Sequencia Carolina Piche](https://user-images.githubusercontent.com/100203253/165604435-e6147c24-d38f-4697-a570-556bb54a36ed.png)
+
 
 
 ## Especificação do Caso de Uso e Protótipo feito por João Lucas de Calorio
