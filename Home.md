@@ -20,7 +20,7 @@ b6f-b2b9-08d2cb2f696c.jpg)
 
 
 ## Especificação do Caso de Uso e Protótipo feito por João Lucas de Calorio
-![Especificação do Caso de USO PARTE 1 Projeto_page-0001](https://user-images.githubusercontent.com/100203031/160944289-30f96290-cebb-4
+![Especificação do Caso de USO PARTE 1 Projeto_page-0001](https://user-images.githubusercontent.com/100203031/165592068-892c3cf3-8d9c-423d-8b5b-776e2b3c996e.jpg)
 ![Especificação do Caso de USO PARTE 1 Projeto_page-0002](https://user-images.githubusercontent.com/100203031/160944298-4c352aa2-368d-40a9-b432-16e9cd2988ca.jpg)
 ![Especificação do Caso de USO PARTE 1 Projeto_page-0003](https://user-images.githubusercontent.com/100203031/160944331-09ddd7b0-e9d6-4a93-a68d-6cb06c2c9fdf.jpg)
 ![PROTOTIPO PARTE 1 PROJETO CLIENTE COMPRADOR](https://user-images.githubusercontent.com/100203031/163080683-fe9bea94-1301-4cad-9eaf-5dd89dfd70d6.png)
