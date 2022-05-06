@@ -37,4 +37,6 @@ b6f-b2b9-08d2cb2f696c.jpg)
 
 ![sequence diagram drawio](https://user-images.githubusercontent.com/100203031/165620630-43e9b63b-9141-4f21-9a02-74f1451eb795.png)
 
+## Diagrama de Classe João Lucas de Calorio
+![Diagrama de Classe](https://user-images.githubusercontent.com/100203031/167183909-d0e7d790-ffaf-477c-8ee8-00a8a9893de6.png)
 
