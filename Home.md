@@ -20,7 +20,8 @@ b6f-b2b9-08d2cb2f696c.jpg)
 
 ## Diagrama de Sequência Carolina Muniz Piche
 
-![Diagrama de Sequencia Carolina Piche](https://user-images.githubusercontent.com/100203253/170137059-799e0dd2-3b8f-4a9d-90e2-e29579e51a52.png)
+![Diagrama de Sequencia Carolina Piche](https://user-images.githubusercontent.com/100203253/170139261-69a45d00-da4e-4a23-9721-dc502e90eeac.png)
+
 
 ## Diagrama de Classes de Projeto Carolina Muniz Piche
 
