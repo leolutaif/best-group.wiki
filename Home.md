@@ -41,7 +41,11 @@ b6f-b2b9-08d2cb2f696c.jpg)
 ## Diagrama de Classe João Lucas de Calorio
 ![Diagrama de Classe](https://user-images.githubusercontent.com/100203031/168919030-b4a3858b-db82-4818-86e3-d3b8d626d8b8.png)
 
-# Diagrama de Pacotes 
+# Arquitetura de Camadas
+
+##  Diagrama de Pacotes 
 ![Diagrama de Pacotes](https://user-images.githubusercontent.com/100203253/170141768-f8ccd7e4-f3c3-4c67-a670-4bb71b2eaf9d.png)
-es)
+
+##  Diagrama de Componentes
+![Diagrama de componentes](https://user-images.githubusercontent.com/100203253/170147385-cd1731cc-9077-4d3b-9c09-23b7c20c5bc0.png)
 
