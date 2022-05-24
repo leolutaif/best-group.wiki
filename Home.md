@@ -24,7 +24,7 @@ b6f-b2b9-08d2cb2f696c.jpg)
 
 ## Diagrama de Classes de Projeto Carolina Muniz Piche
 
-![Diagrama de classe de projeto Carolina Piche](https://user-images.githubusercontent.com/100203253/167034983-fe35dc9a-d8f5-489c-8fcb-24c95cf88d4d.png)
+![Classes de projeto Carolina Piche](https://user-images.githubusercontent.com/100203253/170130845-edcf8c3c-c33e-47a5-8c1b-cec31c4a74c5.png)
 
 ## Especificação do Caso de Uso e Protótipo feito por João Lucas de Calorio
 ![Especificação do Caso de USO PARTE 1 Projeto_page-0001](https://user-images.githubusercontent.com/100203031/165592068-892c3cf3-8d9c-423d-8b5b-776e2b3c996e.jpg)
