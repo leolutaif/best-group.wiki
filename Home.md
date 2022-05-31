@@ -4,7 +4,7 @@
 
 # Diagrama de Domínio
 
-![Diagrama de Classe PROJETO ](https://user-images.githubusercontent.com/100203253/165170610-a4c5df6b-1d56-44f7-a54f-5dc994cf8004.png)
+![Diagrama de Classe PROJETO ](https://user-images.githubusercontent.com/100203253/171285086-d834a066-8ce8-49f1-8d17-2fd69a4561d9.png)
 
 # Diagrama de Casos de Uso
 ![Diagrama Casos de Uso](https://user-images.githubusercontent.com/100203253/165167489-89dd01f8-6680-488c-a47d-73aa2acb302d.jpg)
