@@ -44,8 +44,10 @@ b6f-b2b9-08d2cb2f696c.jpg)
 # Arquitetura de Camadas
 
 ##  Diagrama de Pacotes 
-![Diagrama de Pacotes](https://user-images.githubusercontent.com/100203253/170141768-f8ccd7e4-f3c3-4c67-a670-4bb71b2eaf9d.png)
+![Diagrama de Pacotes](https://user-images.githubusercontent.com/100203253/172218379-bdc2bbea-a1eb-467d-ad70-86f6d2c9028b.png)
+
 
 ##  Diagrama de Componentes
-![Diagrama de componentes](https://user-images.githubusercontent.com/100203253/170147385-cd1731cc-9077-4d3b-9c09-23b7c20c5bc0.png)
+![DIagrama de componentes ](https://user-images.githubusercontent.com/100203253/172218196-7ec6a9de-e0d6-4837-a5c9-5b0788932a23.png)
+
 
