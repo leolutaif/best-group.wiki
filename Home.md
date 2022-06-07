@@ -10,6 +10,14 @@
 ![Diagrama Casos de Uso](https://user-images.githubusercontent.com/100203253/165167489-89dd01f8-6680-488c-a47d-73aa2acb302d.jpg)
 b6f-b2b9-08d2cb2f696c.jpg)
 
+## Especificação do Caso de Uso e Protótipo feito por Leonardo Freitas Lutaif 
+[Caso de Uso Anunciar aluguel do instrumento (arrastado).pdf](https://github.com/leolutaif/best-group/files/8849012/Caso.de.Uso.Anunciar.aluguel.do.instrumento.arrastado.pdf)
+![aluguelmusic 001](https://user-images.githubusercontent.com/100202843/172269322-135bc7e0-ee30-4a7c-8600-4aaa3d997a43.jpeg)
+![aluguelmusic 002](https://user-images.githubusercontent.com/100202843/172269330-22cf7486-efc2-4083-8503-90d2d6464fac.jpeg)
+![aluguelmusic 003](https://user-images.githubusercontent.com/100202843/172269335-add65dd4-6aea-4680-b769-708067e51525.jpeg)
+![aluguelmusic 004](https://user-images.githubusercontent.com/100202843/172269337-911eaf61-6f1e-445a-842e-40ad555eed99.jpeg)
+![aluguelmusic 005](https://user-images.githubusercontent.com/100202843/172269339-d44efcc2-20e7-40a2-9195-f197f324672f.jpeg)
+
 
 ## Especificação do Caso de Uso e Protótipo feito por Carolina Muniz Piche
 ![Caso de Uso Carolina Piche_page-0001](https://user-images.githubusercontent.com/100203253/163266247-5ee2d194-01b9-4259-9e34-b9bd05a540ec.jpg)
