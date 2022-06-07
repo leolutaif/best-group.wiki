@@ -11,7 +11,7 @@
 b6f-b2b9-08d2cb2f696c.jpg)
 
 ## Especificação do Caso de Uso e Protótipo feito por Leonardo Freitas Lutaif 
-[Caso de Uso Anunciar aluguel do instrumento (arrastado).pdf](https://github.com/leolutaif/best-group/files/8849012/Caso.de.Uso.Anunciar.aluguel.do.instrumento.arrastado.pdf)
+![Caso de Uso Anunciar aluguel do instrumento_Page_1](https://user-images.githubusercontent.com/100202843/172269751-07d42d16-9077-4a42-9f1b-ddd26eb3a62c.jpeg)
 ![aluguelmusic 001](https://user-images.githubusercontent.com/100202843/172269322-135bc7e0-ee30-4a7c-8600-4aaa3d997a43.jpeg)
 ![aluguelmusic 002](https://user-images.githubusercontent.com/100202843/172269330-22cf7486-efc2-4083-8503-90d2d6464fac.jpeg)
 ![aluguelmusic 003](https://user-images.githubusercontent.com/100202843/172269335-add65dd4-6aea-4680-b769-708067e51525.jpeg)
