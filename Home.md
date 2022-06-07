@@ -20,6 +20,8 @@ b6f-b2b9-08d2cb2f696c.jpg)
 ## Diagrama de Sequência Leonardo Freitas Lutaif
 ![Untitled Diagram](https://user-images.githubusercontent.com/100202843/172282684-0e142a46-28c0-462a-b929-44463ecae00b.png)
 ## Diagrama de Classe Leonardo Freitas Lutaif
+![Untitled Diagram-2](https://user-images.githubusercontent.com/100202843/172288725-133a784e-a80b-4dc7-b043-c7002c5f3b01.png)
+
 
 
 
