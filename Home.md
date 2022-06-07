@@ -17,6 +17,10 @@ b6f-b2b9-08d2cb2f696c.jpg)
 ![aluguelmusic 003](https://user-images.githubusercontent.com/100202843/172269335-add65dd4-6aea-4680-b769-708067e51525.jpeg)
 ![aluguelmusic 004](https://user-images.githubusercontent.com/100202843/172269337-911eaf61-6f1e-445a-842e-40ad555eed99.jpeg)
 ![aluguelmusic 005](https://user-images.githubusercontent.com/100202843/172269339-d44efcc2-20e7-40a2-9195-f197f324672f.jpeg)
+## Diagrama de Sequência Leonardo Freitas Lutaif
+![Untitled Diagram](https://user-images.githubusercontent.com/100202843/172282684-0e142a46-28c0-462a-b929-44463ecae00b.png)
+## Diagrama de Classe Leonardo Freitas Lutaif
+
 
 
 ## Especificação do Caso de Uso e Protótipo feito por Carolina Muniz Piche
